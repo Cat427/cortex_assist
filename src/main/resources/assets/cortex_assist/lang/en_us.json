@@ -1,0 +1,13 @@
+{
+  "itemGroup.cortex_assist": "Example Mod Tab",
+  "block.cortex_assist.example_block": "Example Block",
+  "item.cortex_assist.example_item": "Example Item",
+
+  "cortex_assist.configuration.title": "Cortex Configs",
+  "cortex_assist.configuration.section.cortex_assist.common.toml": "Cortex Configs",
+  "cortex_assist.configuration.section.cortex_assist.common.toml.title": "Cortex Configs",
+  "cortex_assist.configuration.items": "Item List",
+  "cortex_assist.configuration.logDirtBlock": "Log Dirt Block",
+  "cortex_assist.configuration.magicNumberIntroduction": "Magic Number Text",
+  "cortex_assist.configuration.magicNumber": "Magic Number"
+}
